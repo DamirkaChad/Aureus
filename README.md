@@ -1,6 +1,9 @@
 # AUREUS
 
 A minimalist desktop currency widget for Windows 10 written in pure C++ using Win32 API and GDI+.
+<img width="1594" height="848" alt="Aureus" src="https://github.com/user-attachments/assets/d5d9cbfc-d9b6-44b8-ad12-95725b80cc8d" />
+
+
 
 Its transparent background, thin rounded border, and crisp typography make the widget look very stylish on any desktop. It stays out of the way of your active windows and does not distract from work. At the same time, the application is extremely gentle on system resources: on Windows 10, AUREUS consumes only 0.5 to 2 MB of RAM and puts virtually zero load on the processor.
 
